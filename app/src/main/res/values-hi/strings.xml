@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SafeScribe</string>
+    <string name="app_subtitle">क्रैश-सेफ़ रिकॉर्डर + 100% ऑफ़लाइन AI</string>
+    <string name="notif_channel_name">सुरक्षित रिकॉर्डिंग</string>
+    <string name="notif_channel_desc">स्क्रीन बंद होने पर भी ऑफ़लाइन रिकॉर्डिंग सुरक्षित रखता है</string>
+    <string name="notif_recording_active_title">SafeScribe · ऑफ़लाइन रिकॉर्डिंग जारी</string>
+    <string name="notif_recording_paused_title">SafeScribe · रिकॉर्डिंग रुकी हुई</string>
+    <string name="notif_recording_subtitle">निरंतर फ्लैश सुरक्षा (ADTS + fsync) सक्रिय</string>
+    <string name="action_pause">रोकें</string>
+    <string name="action_resume">जारी रखें</string>
+    <string name="action_stop">बंद करें</string>
+    <string name="error_mic_permission_required">ऑडियो रिकॉर्ड करने के लिए माइक्रोफ़ोन अनुमति आवश्यक है।</string>
+    <string name="error_playback_prepare">प्लेबैक के लिए ऑडियो तैयार नहीं हो सका।</string>
+    <string name="error_playback_failed">प्लेबैक त्रुटि: %1$s</string>
+    <string name="share_chooser_title">SafeScribe से साझा करें</string>
+
+    <string name="tab_record">रिकॉर्ड</string>
+    <string name="tab_library">लाइब्रेरी</string>
+    <string name="tab_settings">सेटिंग्स</string>
+    <string name="badge_pro">PRO</string>
+    <string name="badge_try_pro">Pro आज़माएँ</string>
+    <string name="cat_meeting">मीटिंग</string>
+    <string name="cat_class">क्लास</string>
+    <string name="cat_consultation">परामर्श</string>
+    <string name="cat_interview">इंटरव्यू</string>
+    <string name="cat_note">नोट</string>
+
+    <string name="onboarding_step1_title">क्रैश-सेफ़ ऑडियो रिकॉर्डिंग</string>
+    <string name="onboarding_step1_body">हर सेकंड सीधे फ्लैश मेमोरी में सेव होता है (ADTS + fsync)। बैटरी खत्म होने पर भी आपकी रिकॉर्डिंग अपने-आप रिकवर हो जाती है।</string>
+    <string name="onboarding_step2_title">100% ऑफ़लाइन Whisper AI</string>
+    <string name="onboarding_step2_body">इनबिल्ट Whisper Base INT8 आपके फ़ोन पर ही 99 भाषाओं में ट्रांसक्राइब करता है। न क्लाउड अपलोड, न विज्ञापन।</string>
+    <string name="onboarding_step3_title">खोजें, सारांश बनाएं और एक्सपोर्ट करें</string>
+    <string name="onboarding_step3_body">किसी भी टाइमस्टैम्प पर टैप करें, WhatsApp वॉइस नोट्स इम्पोर्ट करें और PDF, Word (.docx), Markdown या SRT में एक्सपोर्ट करें।</string>
+    <string name="onboarding_skip">छोड़ें</string>
+    <string name="onboarding_next">आगे</string>
+    <string name="onboarding_start">शुरू करें</string>
+
+    <string name="pill_offline_ai">Whisper Base AI · डिवाइस पर 100% ऑफ़लाइन</string>
+    <string name="hint_optional_title">वैकल्पिक शीर्षक (जैसे मीटिंग, लेक्चर 4…)</string>
+    <string name="status_ready">रिकॉर्डिंग के लिए तैयार</string>
+    <string name="status_recording">रिकॉर्डिंग जारी · क्रैश सुरक्षा सक्रिय</string>
+    <string name="status_paused">रुका हुआ · फ्लैश में सुरक्षित</string>
+    <string name="hint_tap_to_record">रिकॉर्ड करने के लिए टैप करें (स्क्रीन बंद में भी काम करता है)</string>
+    <string name="action_bookmark">बुकमार्क</string>
+    <string name="import_audio_title">बाहरी ऑडियो इम्पोर्ट करें</string>
+    <string name="import_audio_subtitle">WhatsApp वॉइस नोट्स, MP3, M4A, WAV या OGG — 100% ऑफ़लाइन ट्रांसक्रिप्शन</string>
+
+    <string name="paywall_title">SafeScribe Pro</string>
+    <string name="paywall_subtitle">डॉक्टरों, वकीलों, छात्रों और टीमों के लिए पूर्ण गोपनीयता</string>
+    <string name="paywall_perk_1">असीमित 100% ऑफ़लाइन Whisper Base ट्रांसक्रिप्शन</string>
+    <string name="paywall_perk_2">Pro एक्सपोर्ट: PDF, Word (.docx), Markdown और SRT</string>
+    <string name="paywall_perk_3">WhatsApp वॉइस नोट्स, MP3, M4A, WAV और OGG इम्पोर्ट</string>
+    <string name="paywall_perk_4">सभी रिकॉर्डिंग और बुकमार्क में त्वरित ग्लोबल सर्च</string>
+    <string name="paywall_perk_5">वैकल्पिक BYOK AI सारांश · कोई विज्ञापन या ट्रैकर नहीं</string>
+    <string name="plan_annual_title">वार्षिक प्लान</string>
+    <string name="plan_annual_trial_sub">7 दिन मुफ़्त ट्रायल · सर्वोत्तम बचत</string>
+    <string name="plan_annual_sub">वार्षिक बिलिंग · कभी भी रद्द करें</string>
+    <string name="plan_annual_badge">52% बचत</string>
+    <string name="plan_lifetime_title">लाइफ़टाइम लाइसेंस</string>
+    <string name="plan_lifetime_sub">एक बार का भुगतान · कोई सब्सक्रिप्शन नहीं, हमेशा के लिए</string>
+    <string name="plan_lifetime_badge">एकमुश्त</string>
+    <string name="plan_monthly_title">मासिक प्लान</string>
+    <string name="plan_monthly_sub">लचीला मासिक प्लान · Google Play से कभी भी रद्द करें</string>
+    <string name="cta_start_trial">7 दिन मुफ़्त शुरू करें</string>
+    <string name="cta_unlock_lifetime">लाइफ़टाइम Pro अनलॉक करें</string>
+    <string name="cta_activate_pro">SafeScribe Pro सक्रिय करें</string>
+    <string name="privacy_footer">आपका ऑडियो कभी आपके फ़ोन से बाहर नहीं जाता</string>
+    <string name="action_restore_purchase">खरीद पुनर्स्थापित करें</string>
+
+    <string name="export_title">एक्सपोर्ट और साझा करें</string>
+    <string name="export_subtitle">क्लाउड अपलोड के बिना आपके डिवाइस पर स्थानीय रूप से तैयार।</string>
+</resources>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Shield silhouette -->
+    <path
+        android:fillColor="#00D2B8"
+        android:fillAlpha="0.16"
+        android:strokeColor="#00D2B8"
+        android:strokeWidth="2.5"
+        android:pathData="M54,22 L76,30 V52 C76,68 66,79 54,85 C42,79 32,68 32,52 V30 Z" />
+    <!-- Soundwave bars inside shield -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M41,49 h3 v10 h-3 z M48,41 h3 v26 h-3 z M55,36 h3 v36 h-3 z M62,45 h3 v18 h-3 z" />
+    <!-- Recording red accent dot -->
+    <path
+        android:fillColor="#FF4B5C"
+        android:pathData="M71,34 a4.5,4.5 0,1 0,0.01 0 Z" />
+</vector>

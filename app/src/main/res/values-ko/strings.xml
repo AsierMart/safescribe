@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SafeScribe</string>
+    <string name="app_subtitle">중단 방지 녹음기 + 100% 오프라인 AI</string>
+    <string name="notif_channel_name">안전 녹음</string>
+    <string name="notif_channel_desc">화면이 꺼져도 오프라인 녹음을 안전하게 유지합니다</string>
+    <string name="notif_recording_active_title">SafeScribe · 오프라인 녹음 중</string>
+    <string name="notif_recording_paused_title">SafeScribe · 녹음 일시정지</string>
+    <string name="notif_recording_subtitle">실시간 플래시 보호 (ADTS + fsync) 작동 중</string>
+    <string name="action_pause">일시정지</string>
+    <string name="action_resume">재개</string>
+    <string name="action_stop">정지</string>
+    <string name="error_mic_permission_required">오디오 녹음을 위해 마이크 권한이 필요합니다.</string>
+    <string name="error_playback_prepare">오디오 재생을 준비할 수 없습니다.</string>
+    <string name="error_playback_failed">재생 오류: %1$s</string>
+    <string name="share_chooser_title">SafeScribe에서 공유</string>
+
+    <string name="tab_record">녹음</string>
+    <string name="tab_library">보관함</string>
+    <string name="tab_settings">설정</string>
+    <string name="badge_pro">PRO</string>
+    <string name="badge_try_pro">Pro 체험</string>
+    <string name="cat_meeting">회의</string>
+    <string name="cat_class">강의</string>
+    <string name="cat_consultation">상담</string>
+    <string name="cat_interview">인터뷰</string>
+    <string name="cat_note">메모</string>
+
+    <string name="onboarding_step1_title">끊김 없는 안전 녹음</string>
+    <string name="onboarding_step1_body">매초 플래시 메모리에 즉시 저장됩니다(ADTS + fsync). 배터리가 꺼져도 녹음 파일이 자동 복구됩니다.</string>
+    <string name="onboarding_step2_title">100% 오프라인 Whisper AI</string>
+    <string name="onboarding_step2_body">내장된 Whisper Base INT8이 기기 내에서 99개 언어를 변환합니다. 클라우드 업로드·광고·추적 없음.</string>
+    <string name="onboarding_step3_title">검색·요약 및 전문가 내보내기</string>
+    <string name="onboarding_step3_body">타임스탬프를 눌러 정확한 초로 이동하고 PDF, Word(.docx), Markdown, SRT로 내보내세요. 매월 30분 무료.</string>
+    <string name="onboarding_skip">건너뛰기</string>
+    <string name="onboarding_next">다음</string>
+    <string name="onboarding_start">시작하기</string>
+
+    <string name="pill_offline_ai">Whisper Base AI · 기기 내 100% 오프라인</string>
+    <string name="hint_optional_title">제목 입력 (선택: 팀 회의, 강의 4…)</string>
+    <string name="status_ready">녹음 준비 완료</string>
+    <string name="status_recording">녹음 중 · 안전 저장 활성화</string>
+    <string name="status_paused">일시정지 · 플래시 저장 완료</string>
+    <string name="hint_tap_to_record">탭하여 녹음 시작 (화면 꺼짐 상태 지원)</string>
+    <string name="action_bookmark">북마크</string>
+    <string name="import_audio_title">외부 오디오 가져오기</string>
+    <string name="import_audio_subtitle">음성 메모, MP3, M4A, WAV, OGG — 100% 오프라인 변환</string>
+
+    <string name="paywall_title">SafeScribe Pro</string>
+    <string name="paywall_subtitle">의료·법률·학생·기업을 위한 완벽한 로컬 프라이버시</string>
+    <string name="paywall_perk_1">무제한 100% 오프라인 Whisper Base 텍스트 변환</string>
+    <string name="paywall_perk_2">Pro 내보내기: PDF, Word (.docx), Markdown, SRT 자막</string>
+    <string name="paywall_perk_3">외부 오디오 가져오기: 음성 메모, MP3, M4A, WAV, OGG</string>
+    <string name="paywall_perk_4">모든 녹음 및 북마크 통합 즉시 검색</string>
+    <string name="paywall_perk_5">선택적 BYOK AI 요약 · 광고 및 트래커 제로</string>
+    <string name="plan_annual_title">연간 플랜</string>
+    <string name="plan_annual_trial_sub">7일 무료 체험 · 최대 할인</string>
+    <string name="plan_annual_sub">연간 결제 · 언제든 취소 가능</string>
+    <string name="plan_annual_badge">52% 절약</string>
+    <string name="plan_lifetime_title">평생 라이선스 (Lifetime)</string>
+    <string name="plan_lifetime_sub">일회성 결제 · 구독 없이 영구 사용</string>
+    <string name="plan_lifetime_badge">평생 소장</string>
+    <string name="plan_monthly_title">월간 플랜</string>
+    <string name="plan_monthly_sub">유연한 월 결제 · Google Play에서 언제든 해지</string>
+    <string name="cta_start_trial">7일 무료 체험 시작</string>
+    <string name="cta_unlock_lifetime">평생 라이선스 구매</string>
+    <string name="cta_activate_pro">SafeScribe Pro 활성화</string>
+    <string name="privacy_footer">오디오는 절대 기기 밖으로 전송되지 않습니다</string>
+    <string name="action_restore_purchase">구매 복원</string>
+
+    <string name="export_title">내보내기 및 공유</string>
+    <string name="export_subtitle">클라우드 전송 없이 기기에서 즉시 생성됩니다.</string>
+</resources>

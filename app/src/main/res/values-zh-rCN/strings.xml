@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SafeScribe</string>
+    <string name="app_subtitle">防中断录音机 + 100% 离线 AI 转写</string>
+    <string name="notif_channel_name">防中断安全录音</string>
+    <string name="notif_channel_desc">息屏时持续保持离线防中断录音</string>
+    <string name="notif_recording_active_title">SafeScribe · 离线录音中</string>
+    <string name="notif_recording_paused_title">SafeScribe · 录音已暂停</string>
+    <string name="notif_recording_subtitle">持续闪存保护 (ADTS + fsync) 已开启</string>
+    <string name="action_pause">暂停</string>
+    <string name="action_resume">继续</string>
+    <string name="action_stop">停止</string>
+    <string name="error_mic_permission_required">录音需要麦克风权限。</string>
+    <string name="error_playback_prepare">无法准备音频播放。</string>
+    <string name="error_playback_failed">播放错误：%1$s</string>
+    <string name="share_chooser_title">从 SafeScribe 分享</string>
+
+    <string name="tab_record">录音</string>
+    <string name="tab_library">录音库</string>
+    <string name="tab_settings">设置</string>
+    <string name="badge_pro">PRO</string>
+    <string name="badge_try_pro">试用 Pro</string>
+    <string name="cat_meeting">会议</string>
+    <string name="cat_class">课程</string>
+    <string name="cat_consultation">问诊/咨询</string>
+    <string name="cat_interview">访谈</string>
+    <string name="cat_note">笔记</string>
+
+    <string name="onboarding_step1_title">防中断安全录音</string>
+    <string name="onboarding_step1_body">每秒直写闪存（ADTS + fsync），即使没电关机也能自动恢复您的会议或课程录音。</string>
+    <string name="onboarding_step2_title">100% 离线 Whisper AI</string>
+    <string name="onboarding_step2_body">内置 Whisper Base INT8 本地支持 99 种语言转写。零云端上传、零广告，守护机密隐私。</string>
+    <string name="onboarding_step3_title">搜索、摘要与专业导出</string>
+    <string name="onboarding_step3_body">点击时间戳跳转至精确秒数，导入外部音频，并导出为 PDF、Word (.docx)、Markdown 或 SRT。每月免费 30 分钟。</string>
+    <string name="onboarding_skip">跳过</string>
+    <string name="onboarding_next">下一步</string>
+    <string name="onboarding_start">立即开始</string>
+
+    <string name="pill_offline_ai">Whisper Base AI · 设备端 100% 离线</string>
+    <string name="hint_optional_title">可选标题（如：项目会议、第4课…）</string>
+    <string name="status_ready">准备录音</string>
+    <string name="status_recording">录音中 · 防中断保护已开启</string>
+    <string name="status_paused">已暂停 · 已保存至闪存</string>
+    <string name="hint_tap_to_record">点击开始录音（支持息屏运行）</string>
+    <string name="action_bookmark">标记</string>
+    <string name="import_audio_title">导入外部音频</string>
+    <string name="import_audio_subtitle">语音消息、MP3、M4A、WAV 或 OGG — 100% 离线转写</string>
+
+    <string name="paywall_title">SafeScribe Pro</string>
+    <string name="paywall_subtitle">专为医生、律师、学生与企业打造的极致隐私</string>
+    <string name="paywall_perk_1">无限时长 100% 离线 Whisper Base 语音转写</string>
+    <string name="paywall_perk_2">专业导出：分页 PDF、Word (.docx)、Markdown 与 SRT 字幕</string>
+    <string name="paywall_perk_3">导入外部音频：语音消息、MP3、M4A、WAV、OGG</string>
+    <string name="paywall_perk_4">跨全部录音与标记的毫秒级全局全文检索</string>
+    <string name="paywall_perk_5">可选自备密钥 AI 摘要 (BYOK) · 零广告零追踪</string>
+    <string name="plan_annual_title">年度订阅</string>
+    <string name="plan_annual_trial_sub">7 天免费试用 · 最超值</string>
+    <string name="plan_annual_sub">按年计费 · 随时取消</string>
+    <string name="plan_annual_badge">省 52%</string>
+    <string name="plan_lifetime_title">终身买断版 (Lifetime)</string>
+    <string name="plan_lifetime_sub">一次付费 · 无订阅，永久拥有</string>
+    <string name="plan_lifetime_badge">一次买断</string>
+    <string name="plan_monthly_title">月度订阅</string>
+    <string name="plan_monthly_sub">按月灵活付费 · 可在 Google Play 随时取消</string>
+    <string name="cta_start_trial">开始 7 天免费试用</string>
+    <string name="cta_unlock_lifetime">解锁终身版 Pro</string>
+    <string name="cta_activate_pro">立即开通 SafeScribe Pro</string>
+    <string name="privacy_footer">您的音频永不离开本机</string>
+    <string name="action_restore_purchase">恢复购买</string>
+
+    <string name="export_title">导出与分享</string>
+    <string name="export_subtitle">全部在设备本地生成，绝不上传云端。</string>
+</resources>

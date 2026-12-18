@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SafeScribe</string>
+    <string name="app_subtitle">Niezawodny Dyktafon + 100% Offline AI</string>
+    <string name="notif_channel_name">Bezpieczne nagrywanie</string>
+    <string name="notif_channel_desc">Chroni nagrywanie offline nawet przy wyłączonym ekranie</string>
+    <string name="notif_recording_active_title">SafeScribe · Nagrywanie offline</string>
+    <string name="notif_recording_paused_title">SafeScribe · Nagrywanie wstrzymane</string>
+    <string name="notif_recording_subtitle">Ciągły zapis do pamięci flash (ADTS + fsync)</string>
+    <string name="action_pause">Pauza</string>
+    <string name="action_resume">Wznów</string>
+    <string name="action_stop">Stop</string>
+    <string name="error_mic_permission_required">Do nagrywania wymagane jest uprawnienie mikrofonu.</string>
+    <string name="error_playback_prepare">Nie udało się przygotować audio do odtwarzania.</string>
+    <string name="error_playback_failed">Błąd odtwarzania: %1$s</string>
+    <string name="share_chooser_title">Udostępnij z SafeScribe</string>
+
+    <string name="tab_record">Nagraj</string>
+    <string name="tab_library">Biblioteka</string>
+    <string name="tab_settings">Ustawienia</string>
+    <string name="badge_pro">PRO</string>
+    <string name="badge_try_pro">Wypróbuj Pro</string>
+    <string name="cat_meeting">Spotkanie</string>
+    <string name="cat_class">Wykład</string>
+    <string name="cat_consultation">Konsultacja</string>
+    <string name="cat_interview">Wywiad</string>
+    <string name="cat_note">Notatka</string>
+
+    <string name="onboarding_step1_title">Nagrywanie odporne na awarie</string>
+    <string name="onboarding_step1_body">Każda sekunda trafia bezpośrednio do pamięci flash (ADTS + fsync). Nawet przy rozładowaniu telefonu nagranie zostanie odzyskane.</string>
+    <string name="onboarding_step2_title">100% Offline Whisper AI</string>
+    <string name="onboarding_step2_body">Wbudowany Whisper Base INT8 transkrybuje 99 języków lokalnie na telefonie. Zero chmury, zero reklam, pełna zgodność z RODO.</string>
+    <string name="onboarding_step3_title">Szukaj, streszczaj i eksportuj</string>
+    <string name="onboarding_step3_body">Kliknij znacznik czasu, aby przeskoczyć do sekundy, importuj głosówki z WhatsApp i eksportuj do PDF, Word (.docx), Markdown lub SRT.</string>
+    <string name="onboarding_skip">Pomiń</string>
+    <string name="onboarding_next">Dalej</string>
+    <string name="onboarding_start">Rozpocznij</string>
+
+    <string name="pill_offline_ai">Whisper Base AI · 100% Offline na urządzeniu</string>
+    <string name="hint_optional_title">Opcjonalny tytuł (np. Narada, Wykład 4…)</string>
+    <string name="status_ready">GOTOWY DO NAGRYWANIA</string>
+    <string name="status_recording">NAGRYWANIE · OCHRONA AKTYWNA</string>
+    <string name="status_paused">PAUZA · ZAPISANO W FLASH</string>
+    <string name="hint_tap_to_record">Dotknij, aby nagrać (działa przy wyłączonym ekranie)</string>
+    <string name="action_bookmark">Zakładka</string>
+    <string name="import_audio_title">Importuj zewnętrzne audio</string>
+    <string name="import_audio_subtitle">Głosówki WhatsApp, MP3, M4A, WAV lub OGG — transkrypcja 100% offline</string>
+
+    <string name="paywall_title">SafeScribe Pro</string>
+    <string name="paywall_subtitle">Absolutna prywatność dla lekarzy, prawników, studentów i firm</string>
+    <string name="paywall_perk_1">Nielimitowana transkrypcja Whisper Base 100% offline</string>
+    <string name="paywall_perk_2">Eksport Pro: PDF, Word (.docx), Markdown i napisy SRT</string>
+    <string name="paywall_perk_3">Import głosówek WhatsApp, MP3, M4A, WAV i OGG</string>
+    <string name="paywall_perk_4">Błyskawiczne wyszukiwanie we wszystkich transkrypcjach</string>
+    <string name="paywall_perk_5">Opcjonalne podsumowanie AI BYOK · Zero reklam i trackerów</string>
+    <string name="plan_annual_title">Plan Roczny</string>
+    <string name="plan_annual_trial_sub">7 dni za darmo · Najlepsza oferta</string>
+    <string name="plan_annual_sub">Płatność roczna · Anuluj kiedy chcesz</string>
+    <string name="plan_annual_badge">OSZCZĘDŹ 52%</string>
+    <string name="plan_lifetime_title">Licencja Dożywotnia (Lifetime)</string>
+    <string name="plan_lifetime_sub">Jednorazowa płatność · Bez subskrypcji na zawsze</string>
+    <string name="plan_lifetime_badge">JEDNORAZOWO</string>
+    <string name="plan_monthly_title">Plan Miesięczny</string>
+    <string name="plan_monthly_sub">Elastycznie co miesiąc · Anuluj w Google Play</string>
+    <string name="cta_start_trial">Zacznij 7 dni za darmo</string>
+    <string name="cta_unlock_lifetime">Odblokuj na zawsze</string>
+    <string name="cta_activate_pro">Aktywuj SafeScribe Pro</string>
+    <string name="privacy_footer">Twoje nagrania nigdy nie opuszczają telefonu</string>
+    <string name="action_restore_purchase">Przywróć zakup</string>
+
+    <string name="export_title">Eksportuj i udostępnij</string>
+    <string name="export_subtitle">Generowane lokalnie na urządzeniu bez chmury.</string>
+</resources>

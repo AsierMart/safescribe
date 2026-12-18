@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SafeScribe</string>
+    <string name="app_subtitle">高耐久レコーダー + 完全オフラインAI文字起こし</string>
+    <string name="notif_channel_name">保護録音サービス</string>
+    <string name="notif_channel_desc">画面オフでもオフライン録音を安全に継続します</string>
+    <string name="notif_recording_active_title">SafeScribe · オフライン録音中</string>
+    <string name="notif_recording_paused_title">SafeScribe · 録音一時停止中</string>
+    <string name="notif_recording_subtitle">フラッシュ連続保護 (ADTS + fsync) 有効</string>
+    <string name="action_pause">一時停止</string>
+    <string name="action_resume">再開</string>
+    <string name="action_stop">停止</string>
+    <string name="error_mic_permission_required">録音にはマイクの権限が必要です。</string>
+    <string name="error_playback_prepare">再生用の音声を準備できませんでした。</string>
+    <string name="error_playback_failed">再生エラー: %1$s</string>
+    <string name="share_chooser_title">SafeScribeから共有</string>
+
+    <string name="tab_record">録音</string>
+    <string name="tab_library">ライブラリ</string>
+    <string name="tab_settings">設定</string>
+    <string name="badge_pro">PRO</string>
+    <string name="badge_try_pro">Proを試す</string>
+    <string name="cat_meeting">会議</string>
+    <string name="cat_class">講義</string>
+    <string name="cat_consultation">診察・相談</string>
+    <string name="cat_interview">取材</string>
+    <string name="cat_note">メモ</string>
+
+    <string name="onboarding_step1_title">電源断に強い安全録音</string>
+    <string name="onboarding_step1_body">毎秒フラッシュへ直接保存（ADTS + fsync）。バッテリー切れや強制終了でも会議や講義を自動復旧します。</string>
+    <string name="onboarding_step2_title">完全オフライン Whisper AI</string>
+    <string name="onboarding_step2_body">内蔵Whisper Base INT8が端末内で99言語を文字起こし。クラウド送信ゼロ・広告ゼロで機密情報も安心です。</string>
+    <string name="onboarding_step3_title">検索・要約・プロ向け出力</string>
+    <string name="onboarding_step3_body">タイムスタンプから該当箇所へ即ジャンプ。音声インポートやPDF・Word・Markdown・SRT出力に対応。毎月30分無料。</string>
+    <string name="onboarding_skip">スキップ</string>
+    <string name="onboarding_next">次へ</string>
+    <string name="onboarding_start">はじめる</string>
+
+    <string name="pill_offline_ai">Whisper Base AI · 端末内100%オフライン</string>
+    <string name="hint_optional_title">タイトル（任意：定例会議、講義4など…）</string>
+    <string name="status_ready">録音準備完了</string>
+    <string name="status_recording">録音中 · 保護保存アクティブ</string>
+    <string name="status_paused">一時停止中 · 保存済み</string>
+    <string name="hint_tap_to_record">タップして録音開始（画面オフでも動作）</string>
+    <string name="action_bookmark">しおり</string>
+    <string name="import_audio_title">外部音声をインポート</string>
+    <string name="import_audio_subtitle">ボイスメモ・MP3・M4A・WAV・OGGを100%オフライン文字起こし</string>
+
+    <string name="paywall_title">SafeScribe Pro</string>
+    <string name="paywall_subtitle">医療・法務・研究・ビジネス向けの徹底プライバシー</string>
+    <string name="paywall_perk_1">完全オフライン Whisper Base 文字起こしが無制限</string>
+    <string name="paywall_perk_2">Pro出力：PDF・Word (.docx)・Markdown・SRT字幕</string>
+    <string name="paywall_perk_3">外部音声インポート（MP3・M4A・WAV・OGG・ボイスメモ）</string>
+    <string name="paywall_perk_4">全録音・ブックマーク横断の高速全文検索</string>
+    <string name="paywall_perk_5">任意のBYOK AI要約対応 · 広告・トラッカー完全ゼロ</string>
+    <string name="plan_annual_title">年額プラン</string>
+    <string name="plan_annual_trial_sub">7日間無料トライアル · 最もお得</string>
+    <string name="plan_annual_sub">年単位で請求 · いつでも解約可能</string>
+    <string name="plan_annual_badge">52%お得</string>
+    <string name="plan_lifetime_title">買い切りライセンス (Lifetime)</string>
+    <string name="plan_lifetime_sub">1回払い · サブスク不要で永久利用</string>
+    <string name="plan_lifetime_badge">買い切り</string>
+    <string name="plan_monthly_title">月額プラン</string>
+    <string name="plan_monthly_sub">いつでもGoogle Playから解約可能</string>
+    <string name="cta_start_trial">7日間無料で試す</string>
+    <string name="cta_unlock_lifetime">買い切りProを解除</string>
+    <string name="cta_activate_pro">SafeScribe Proを有効化</string>
+    <string name="privacy_footer">音声データは端末の外へ一切送信されません</string>
+    <string name="action_restore_purchase">購入を復元</string>
+
+    <string name="export_title">書き出し・共有</string>
+    <string name="export_subtitle">クラウド送信なしで端末内に直接生成されます。</string>
+</resources>

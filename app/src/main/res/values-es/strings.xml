@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SafeScribe</string>
+    <string name="app_subtitle">Grabadora + Whisper IA 100% Offline</string>
+    <string name="notif_channel_name">Grabación anti-cortes</string>
+    <string name="notif_channel_desc">Mantiene la grabación offline protegida incluso con la pantalla apagada</string>
+    <string name="notif_recording_active_title">SafeScribe · Grabando offline</string>
+    <string name="notif_recording_paused_title">SafeScribe · Grabación en pausa</string>
+    <string name="notif_recording_subtitle">Guardado continuo anti-cortes (ADTS + fsync) activo</string>
+    <string name="action_pause">Pausar</string>
+    <string name="action_resume">Reanudar</string>
+    <string name="action_stop">Detener</string>
+    <string name="error_mic_permission_required">Se necesita permiso de micrófono para grabar audio.</string>
+    <string name="error_playback_prepare">No se pudo preparar el audio para reproducirlo.</string>
+    <string name="error_playback_failed">Error al reproducir: %1$s</string>
+    <string name="share_chooser_title">Compartir desde SafeScribe</string>
+
+    <!-- Navigation & Categories -->
+    <string name="tab_record">Grabar</string>
+    <string name="tab_library">Biblioteca</string>
+    <string name="tab_settings">Ajustes</string>
+    <string name="badge_pro">PRO</string>
+    <string name="badge_try_pro">Prueba Pro</string>
+    <string name="cat_meeting">Reunión</string>
+    <string name="cat_class">Clase</string>
+    <string name="cat_consultation">Consulta</string>
+    <string name="cat_interview">Entrevista</string>
+    <string name="cat_note">Nota</string>
+
+    <!-- Onboarding (3 steps) -->
+    <string name="onboarding_step1_title">Grabación indestructible anti-cortes</string>
+    <string name="onboarding_step1_body">Cada segundo se guarda en memoria flash (ADTS + fsync). Aunque te quedes sin batería o el móvil se apague, tu reunión o clase se recupera sola.</string>
+    <string name="onboarding_step2_title">IA Whisper 100 % Offline</string>
+    <string name="onboarding_step2_body">Whisper Base INT8 integrado transcribe en 99 idiomas dentro de tu propio móvil. Cero subidas a la nube, cero anuncios y privacidad total RGPD.</string>
+    <string name="onboarding_step3_title">Busca, resume y exporta</string>
+    <string name="onboarding_step3_body">Toca cualquier marca de tiempo para saltar al segundo exacto, importa notas de voz de WhatsApp y exporta a PDF, Word (.docx), Markdown o SRT. Incluye 30 min IA/mes gratis.</string>
+    <string name="onboarding_skip">Omitir</string>
+    <string name="onboarding_next">Siguiente</string>
+    <string name="onboarding_start">Empezar</string>
+
+    <!-- Record Screen -->
+    <string name="pill_offline_ai">Whisper Base IA · 100% Offline en tu móvil</string>
+    <string name="hint_optional_title">Título opcional (ej. Comité médico, Clase Tema 4…)</string>
+    <string name="status_ready">LISTO PARA GRABAR</string>
+    <string name="status_recording">GRABANDO · PROTECCIÓN ANTI-CORTES</string>
+    <string name="status_paused">EN PAUSA · GUARDADO EN FLASH</string>
+    <string name="hint_tap_to_record">Pulsa para grabar (funciona con pantalla apagada)</string>
+    <string name="action_bookmark">Marcar</string>
+    <string name="import_audio_title">Importar audio externo</string>
+    <string name="import_audio_subtitle">Notas de voz de WhatsApp, MP3, M4A, WAV u OGG — transcritos 100% offline</string>
+
+    <!-- Paywall -->
+    <string name="paywall_title">SafeScribe Pro</string>
+    <string name="paywall_subtitle">Privacidad absoluta para médicos, abogados, docentes y empresas</string>
+    <string name="paywall_perk_1">Transcripción Whisper Base 100% offline ilimitada (sin tope mensual)</string>
+    <string name="paywall_perk_2">Exportación Pro: PDF paginado, Word (.docx), Markdown y subtítulos SRT</string>
+    <string name="paywall_perk_3">Importa notas de voz de WhatsApp, MP3, M4A, WAV y OGG</string>
+    <string name="paywall_perk_4">Búsqueda global instantánea en todas tus grabaciones y marcadores</string>
+    <string name="paywall_perk_5">Resumen IA opcional con tu clave (BYOK) · Sin anuncios ni rastreadores</string>
+    <string name="plan_annual_title">Plan Anual</string>
+    <string name="plan_annual_trial_sub">7 días gratis · Mejor precio</string>
+    <string name="plan_annual_sub">Facturación anual · Cancela cuando quieras</string>
+    <string name="plan_annual_badge">AHORRA 52%</string>
+    <string name="plan_lifetime_title">Licencia Vitalicia (Lifetime)</string>
+    <string name="plan_lifetime_sub">Pago único · Sin suscripción, tuyo para siempre</string>
+    <string name="plan_lifetime_badge">PAGO ÚNICO</string>
+    <string name="plan_monthly_title">Plan Mensual</string>
+    <string name="plan_monthly_sub">Sin permanencia · Cancela cuando quieras en Google Play</string>
+    <string name="cta_start_trial">Empezar 7 días gratis</string>
+    <string name="cta_unlock_lifetime">Desbloquear para siempre</string>
+    <string name="cta_activate_pro">Activar SafeScribe Pro</string>
+    <string name="privacy_footer">Tus audios nunca salen del móvil</string>
+    <string name="action_restore_purchase">Restaurar compra</string>
+
+    <!-- Export -->
+    <string name="export_title">Exportar y compartir</string>
+    <string name="export_subtitle">Generado localmente en tu dispositivo sin subir nada a la nube.</string>
+</resources>

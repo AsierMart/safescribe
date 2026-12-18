@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SafeScribe</string>
+    <string name="app_subtitle">Надёжный диктофон + 100% Офлайн ИИ</string>
+    <string name="notif_channel_name">Защищённая запись</string>
+    <string name="notif_channel_desc">Сохраняет запись при выключенном экране</string>
+    <string name="notif_recording_active_title">SafeScribe · Офлайн-запись</string>
+    <string name="notif_recording_paused_title">SafeScribe · Запись на паузе</string>
+    <string name="notif_recording_subtitle">Непрерывная защита на флеш-памяти (ADTS + fsync)</string>
+    <string name="action_pause">Пауза</string>
+    <string name="action_resume">Продолжить</string>
+    <string name="action_stop">Стоп</string>
+    <string name="error_mic_permission_required">Для записи требуется разрешение на микрофон.</string>
+    <string name="error_playback_prepare">Не удалось подготовить аудио к воспроизведению.</string>
+    <string name="error_playback_failed">Ошибка воспроизведения: %1$s</string>
+    <string name="share_chooser_title">Поделиться из SafeScribe</string>
+
+    <string name="tab_record">Запись</string>
+    <string name="tab_library">Библиотека</string>
+    <string name="tab_settings">Настройки</string>
+    <string name="badge_pro">PRO</string>
+    <string name="badge_try_pro">Pro</string>
+    <string name="cat_meeting">Встреча</string>
+    <string name="cat_class">Лекция</string>
+    <string name="cat_consultation">Консультация</string>
+    <string name="cat_interview">Интервью</string>
+    <string name="cat_note">Заметка</string>
+
+    <string name="onboarding_step1_title">Запись без потери данных</string>
+    <string name="onboarding_step1_body">Каждая секунда записывается напрямую во флеш-память (ADTS + fsync). Даже при разряде батареи запись восстановится автоматически.</string>
+    <string name="onboarding_step2_title">100% Офлайн Whisper ИИ</string>
+    <string name="onboarding_step2_body">Встроенная модель Whisper Base INT8 расшифровывает 99 языков прямо на телефоне. Без облака и рекламы.</string>
+    <string name="onboarding_step3_title">Поиск, резюме и экспорт</string>
+    <string name="onboarding_step3_body">Нажмите на таймкод для перехода к нужной секунде, импортируйте голосовые из WhatsApp и экспортируйте в PDF, Word (.docx), Markdown или SRT.</string>
+    <string name="onboarding_skip">Пропустить</string>
+    <string name="onboarding_next">Далее</string>
+    <string name="onboarding_start">Начать</string>
+
+    <string name="pill_offline_ai">Whisper Base ИИ · 100% Офлайн на устройстве</string>
+    <string name="hint_optional_title">Название (необязательно: Встреча, Лекция 4…)</string>
+    <string name="status_ready">ГОТОВ К ЗАПИСИ</string>
+    <string name="status_recording">ЗАПИСЬ · ЗАЩИТА АКТИВНА</string>
+    <string name="status_paused">ПАУЗА · СОХРАНЕНО</string>
+    <string name="hint_tap_to_record">Нажмите для записи (работает при выключенном экране)</string>
+    <string name="action_bookmark">Метка</string>
+    <string name="import_audio_title">Импорт внешнего аудио</string>
+    <string name="import_audio_subtitle">Голосовые WhatsApp, MP3, M4A, WAV или OGG — 100% офлайн</string>
+
+    <string name="paywall_title">SafeScribe Pro</string>
+    <string name="paywall_subtitle">Полная приватность для врачей, юристов, студентов и бизнеса</string>
+    <string name="paywall_perk_1">Безлимитная офлайн-транскрибация Whisper Base</string>
+    <string name="paywall_perk_2">Экспорт Pro: PDF, Word (.docx), Markdown и субтитры SRT</string>
+    <string name="paywall_perk_3">Импорт голосовых WhatsApp, MP3, M4A, WAV и OGG</string>
+    <string name="paywall_perk_4">Мгновенный глобальный поиск по всем записям</string>
+    <string name="paywall_perk_5">Опциональное ИИ-резюме (BYOK) · Без рекламы и трекеров</string>
+    <string name="plan_annual_title">Годовой план</string>
+    <string name="plan_annual_trial_sub">7 дней бесплатно · Выгоднее всего</string>
+    <string name="plan_annual_sub">Ежегодная оплата · Отмена в любой момент</string>
+    <string name="plan_annual_badge">СКИДКА 52%</string>
+    <string name="plan_lifetime_title">Пожизненная лицензия</string>
+    <string name="plan_lifetime_sub">Единоразовый платёж · Без подписки навсегда</string>
+    <string name="plan_lifetime_badge">НАВСЕГДА</string>
+    <string name="plan_monthly_title">Месячный план</string>
+    <string name="plan_monthly_sub">Гибкая помесячная оплата · Отмена в Google Play</string>
+    <string name="cta_start_trial">Начать 7 дней бесплатно</string>
+    <string name="cta_unlock_lifetime">Купить навсегда</string>
+    <string name="cta_activate_pro">Активировать SafeScribe Pro</string>
+    <string name="privacy_footer">Ваши аудиозаписи никогда не покидают телефон</string>
+    <string name="action_restore_purchase">Восстановить покупку</string>
+
+    <string name="export_title">Экспорт и отправка</string>
+    <string name="export_subtitle">Создаётся локально на устройстве без облака.</string>
+</resources>

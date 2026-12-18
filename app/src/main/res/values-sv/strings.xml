@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SafeScribe</string>
+    <string name="app_subtitle">Kraschsäker Inspelare + 100% Offline AI</string>
+    <string name="notif_channel_name">Säker inspelning</string>
+    <string name="notif_channel_desc">Håller offlineinspelning skyddad med släckt skärm</string>
+    <string name="notif_recording_active_title">SafeScribe · Spelar in offline</string>
+    <string name="notif_recording_paused_title">SafeScribe · Inspelning pausad</string>
+    <string name="notif_recording_subtitle">Kontinuerligt flash-skydd (ADTS + fsync) aktivt</string>
+    <string name="action_pause">Pausa</string>
+    <string name="action_resume">Återuppta</string>
+    <string name="action_stop">Stoppa</string>
+    <string name="error_mic_permission_required">Mikrofonbehörighet krävs för att spela in ljud.</string>
+    <string name="error_playback_prepare">Kunde inte förbereda ljud för uppspelning.</string>
+    <string name="error_playback_failed">Uppspelningsfel: %1$s</string>
+    <string name="share_chooser_title">Dela från SafeScribe</string>
+
+    <string name="tab_record">Spela in</string>
+    <string name="tab_library">Bibliotek</string>
+    <string name="tab_settings">Inställningar</string>
+    <string name="badge_pro">PRO</string>
+    <string name="badge_try_pro">Prova Pro</string>
+    <string name="cat_meeting">Möte</string>
+    <string name="cat_class">Föreläsning</string>
+    <string name="cat_consultation">Konsultation</string>
+    <string name="cat_interview">Intervju</string>
+    <string name="cat_note">Anteckning</string>
+
+    <string name="onboarding_step1_title">Kraschsäker ljudinspelning</string>
+    <string name="onboarding_step1_body">Varje sekund skrivs direkt till flashminne (ADTS + fsync). Även om batteriet tar slut återställs din inspelning automatiskt.</string>
+    <string name="onboarding_step2_title">100% Offline Whisper AI</string>
+    <string name="onboarding_step2_body">Inbyggd Whisper Base INT8 transkriberar 99 språk lokalt på mobilen. Inga molnuppladdningar, ingen reklam och GDPR-säkert.</string>
+    <string name="onboarding_step3_title">Sök, sammanfatta &amp; exportera</string>
+    <string name="onboarding_step3_body">Tryck på en tidsstämpel för att hoppa direkt, importera WhatsApp-röstmeddelanden och exportera till PDF, Word (.docx), Markdown eller SRT.</string>
+    <string name="onboarding_skip">Hoppa över</string>
+    <string name="onboarding_next">Nästa</string>
+    <string name="onboarding_start">Kom igång</string>
+
+    <string name="pill_offline_ai">Whisper Base AI · 100% Offline på enheten</string>
+    <string name="hint_optional_title">Valfri titel (t.ex. Styrelsemöte, Föreläsning 4…)</string>
+    <string name="status_ready">REDO ATT SPELA IN</string>
+    <string name="status_recording">SPELAR IN · KRASCHSKYDD AKTIVT</string>
+    <string name="status_paused">PAUSAD · SPARAD I FLASH</string>
+    <string name="hint_tap_to_record">Tryck för att spela in (fungerar med skärmen av)</string>
+    <string name="action_bookmark">Bokmärke</string>
+    <string name="import_audio_title">Importera externt ljud</string>
+    <string name="import_audio_subtitle">WhatsApp-röstmeddelanden, MP3, M4A, WAV eller OGG — 100% offline</string>
+
+    <string name="paywall_title">SafeScribe Pro</string>
+    <string name="paywall_subtitle">Total integritet för läkare, jurister, studenter &amp; företag</string>
+    <string name="paywall_perk_1">Obegränsad 100% offline Whisper Base-transkribering</string>
+    <string name="paywall_perk_2">Pro-export: PDF, Word (.docx), Markdown &amp; SRT-undertexter</string>
+    <string name="paywall_perk_3">Importera WhatsApp-ljud, MP3, M4A, WAV &amp; OGG</string>
+    <string name="paywall_perk_4">Direkt global sökning i alla transkriptioner</string>
+    <string name="paywall_perk_5">Valfri BYOK AI-sammanfattning · Noll reklam och spårning</string>
+    <string name="plan_annual_title">Årsplan</string>
+    <string name="plan_annual_trial_sub">7 dagar gratis · Bästa värde</string>
+    <string name="plan_annual_sub">Årsbetalning · Avsluta när som helst</string>
+    <string name="plan_annual_badge">SPARA 52%</string>
+    <string name="plan_lifetime_title">Livstidslicens (Lifetime)</string>
+    <string name="plan_lifetime_sub">Engångsbetalning · Ingen prenumeration, din för alltid</string>
+    <string name="plan_lifetime_badge">ENGÅNGS</string>
+    <string name="plan_monthly_title">Månadsplan</string>
+    <string name="plan_monthly_sub">Flexibelt månadsvis · Avsluta i Google Play</string>
+    <string name="cta_start_trial">Starta 7 dagar gratis</string>
+    <string name="cta_unlock_lifetime">Lås upp Livstid Pro</string>
+    <string name="cta_activate_pro">Aktivera SafeScribe Pro</string>
+    <string name="privacy_footer">Ditt ljud lämnar aldrig din mobil</string>
+    <string name="action_restore_purchase">Återställ köp</string>
+
+    <string name="export_title">Exportera &amp; dela</string>
+    <string name="export_subtitle">Skapas lokalt på din enhet utan molnuppladdning.</string>
+</resources>

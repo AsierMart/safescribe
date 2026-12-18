@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SafeScribe</string>
+    <string name="app_subtitle">Crash-Safe Recorder + 100% Offline AI</string>
+    <string name="notif_channel_name">Crash-Safe Recording</string>
+    <string name="notif_channel_desc">Keeps offline crash-safe recording active while screen is off</string>
+    <string name="notif_recording_active_title">SafeScribe · Recording offline</string>
+    <string name="notif_recording_paused_title">SafeScribe · Recording paused</string>
+    <string name="notif_recording_subtitle">Continuous flash protection (ADTS + fsync) active</string>
+    <string name="action_pause">Pause</string>
+    <string name="action_resume">Resume</string>
+    <string name="action_stop">Stop</string>
+    <string name="error_mic_permission_required">Microphone permission is required to record audio.</string>
+    <string name="error_playback_prepare">Could not prepare audio for playback.</string>
+    <string name="error_playback_failed">Playback error: %1$s</string>
+    <string name="share_chooser_title">Share from SafeScribe</string>
+
+    <!-- Navigation & Categories -->
+    <string name="tab_record">Record</string>
+    <string name="tab_library">Library</string>
+    <string name="tab_settings">Settings</string>
+    <string name="badge_pro">PRO</string>
+    <string name="badge_try_pro">Try Pro</string>
+    <string name="cat_meeting">Meeting</string>
+    <string name="cat_class">Class</string>
+    <string name="cat_consultation">Consultation</string>
+    <string name="cat_interview">Interview</string>
+    <string name="cat_note">Note</string>
+
+    <!-- Onboarding (3 steps) -->
+    <string name="onboarding_step1_title">Crash-Safe Audio Recording</string>
+    <string name="onboarding_step1_body">Every second is written directly to flash storage (ADTS + fsync). Even if your battery dies or the phone shuts off, your meeting or class is recovered automatically.</string>
+    <string name="onboarding_step2_title">100% Offline Whisper AI</string>
+    <string name="onboarding_step2_body">Built-in Whisper Base INT8 transcribes in 99 languages directly on your phone. Zero cloud uploads, zero ads, and full GDPR/confidentiality compliance.</string>
+    <string name="onboarding_step3_title">Search, Summarize &amp; Export</string>
+    <string name="onboarding_step3_body">Tap any timestamp to jump right to that second, import WhatsApp voice notes, and export cleanly to PDF, Word (.docx), Markdown, or SRT. Includes 30 free AI min/month.</string>
+    <string name="onboarding_skip">Skip</string>
+    <string name="onboarding_next">Next</string>
+    <string name="onboarding_start">Get Started</string>
+
+    <!-- Record Screen -->
+    <string name="pill_offline_ai">Whisper Base AI · 100% Offline on device</string>
+    <string name="hint_optional_title">Optional title (e.g. Board Meeting, Lecture 4…)</string>
+    <string name="status_ready">READY TO RECORD</string>
+    <string name="status_recording">RECORDING · CRASH-SAFE ACTIVE</string>
+    <string name="status_paused">PAUSED · SAVED TO FLASH</string>
+    <string name="hint_tap_to_record">Tap to record (works with screen off)</string>
+    <string name="action_bookmark">Bookmark</string>
+    <string name="import_audio_title">Import external audio</string>
+    <string name="import_audio_subtitle">WhatsApp voice notes, MP3, M4A, WAV or OGG — transcribed 100% offline</string>
+
+    <!-- Paywall -->
+    <string name="paywall_title">SafeScribe Pro</string>
+    <string name="paywall_subtitle">Absolute privacy for doctors, lawyers, students &amp; teams</string>
+    <string name="paywall_perk_1">Unlimited 100% offline Whisper Base transcription (no monthly cap)</string>
+    <string name="paywall_perk_2">Pro exports: Paginated PDF, Word (.docx), Markdown &amp; SRT subtitles</string>
+    <string name="paywall_perk_3">Import external audio: WhatsApp voice notes, MP3, M4A, WAV &amp; OGG</string>
+    <string name="paywall_perk_4">Instant global search across all transcripts &amp; bookmarks</string>
+    <string name="paywall_perk_5">Optional BYOK AI summary (your own key) · Zero ads &amp; zero trackers</string>
+    <string name="plan_annual_title">Annual Plan</string>
+    <string name="plan_annual_trial_sub">7-day free trial · Best value</string>
+    <string name="plan_annual_sub">Billed yearly · Cancel anytime</string>
+    <string name="plan_annual_badge">SAVE 52%</string>
+    <string name="plan_lifetime_title">Lifetime License</string>
+    <string name="plan_lifetime_sub">One-time payment · No subscription, yours forever</string>
+    <string name="plan_lifetime_badge">ONE-TIME</string>
+    <string name="plan_monthly_title">Monthly Plan</string>
+    <string name="plan_monthly_sub">Flexible monthly · Cancel anytime in Google Play</string>
+    <string name="cta_start_trial">Start 7-day free trial</string>
+    <string name="cta_unlock_lifetime">Unlock Lifetime Pro</string>
+    <string name="cta_activate_pro">Activate SafeScribe Pro</string>
+    <string name="privacy_footer">Your audio never leaves your device</string>
+    <string name="action_restore_purchase">Restore purchase</string>
+
+    <!-- Export -->
+    <string name="export_title">Export &amp; Share</string>
+    <string name="export_subtitle">Generated locally on your phone with zero cloud uploads.</string>
+</resources>

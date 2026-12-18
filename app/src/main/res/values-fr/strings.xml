@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SafeScribe</string>
+    <string name="app_subtitle">Enregistreur anti-coupure + IA 100 % Hors-ligne</string>
+    <string name="notif_channel_name">Enregistrement sécurisé</string>
+    <string name="notif_channel_desc">Maintient l\'enregistrement hors-ligne actif même écran éteint</string>
+    <string name="notif_recording_active_title">SafeScribe · Enregistrement hors-ligne</string>
+    <string name="notif_recording_paused_title">SafeScribe · Enregistrement en pause</string>
+    <string name="notif_recording_subtitle">Protection continue sur mémoire flash (ADTS + fsync)</string>
+    <string name="action_pause">Pause</string>
+    <string name="action_resume">Reprendre</string>
+    <string name="action_stop">Arrêter</string>
+    <string name="error_mic_permission_required">L\'autorisation du microphone est requise pour enregistrer.</string>
+    <string name="error_playback_prepare">Impossible de préparer l\'audio pour la lecture.</string>
+    <string name="error_playback_failed">Erreur de lecture : %1$s</string>
+    <string name="share_chooser_title">Partager depuis SafeScribe</string>
+
+    <string name="tab_record">Enregistrer</string>
+    <string name="tab_library">Bibliothèque</string>
+    <string name="tab_settings">Paramètres</string>
+    <string name="badge_pro">PRO</string>
+    <string name="badge_try_pro">Essayer Pro</string>
+    <string name="cat_meeting">Réunion</string>
+    <string name="cat_class">Cours</string>
+    <string name="cat_consultation">Consultation</string>
+    <string name="cat_interview">Entretien</string>
+    <string name="cat_note">Note</string>
+
+    <string name="onboarding_step1_title">Enregistrement anti-coupure</string>
+    <string name="onboarding_step1_body">Chaque seconde est écrite en mémoire flash (ADTS + fsync). Même si la batterie s\'épuise, votre enregistrement est récupéré automatiquement.</string>
+    <string name="onboarding_step2_title">IA Whisper 100 % Hors-ligne</string>
+    <string name="onboarding_step2_body">Whisper Base INT8 intégré transcrit en 99 langues directement sur votre téléphone. Zéro envoi cloud, zéro pub, conforme RGPD.</string>
+    <string name="onboarding_step3_title">Rechercher, résumer et exporter</string>
+    <string name="onboarding_step3_body">Touchez un horodatage pour sauter à la seconde exacte, importez des vocaux WhatsApp et exportez en PDF, Word (.docx), Markdown ou SRT. 30 min/mois offertes.</string>
+    <string name="onboarding_skip">Passer</string>
+    <string name="onboarding_next">Suivant</string>
+    <string name="onboarding_start">Commencer</string>
+
+    <string name="pill_offline_ai">IA Whisper Base · 100 % Hors-ligne sur l\'appareil</string>
+    <string name="hint_optional_title">Titre optionnel (ex. Réunion comité, Cours 4…)</string>
+    <string name="status_ready">PRÊT À ENREGISTRER</string>
+    <string name="status_recording">ENREGISTREMENT · ANTI-COUPURE ACTIF</string>
+    <string name="status_paused">EN PAUSE · SAUVEGARDÉ EN FLASH</string>
+    <string name="hint_tap_to_record">Touchez pour enregistrer (fonctionne écran éteint)</string>
+    <string name="action_bookmark">Marqueur</string>
+    <string name="import_audio_title">Importer un audio externe</string>
+    <string name="import_audio_subtitle">Vocaux WhatsApp, MP3, M4A, WAV ou OGG — transcrits 100 % hors-ligne</string>
+
+    <string name="paywall_title">SafeScribe Pro</string>
+    <string name="paywall_subtitle">Confidentialité absolue pour médecins, avocats, étudiants et équipes</string>
+    <string name="paywall_perk_1">Transcription Whisper Base 100 % hors-ligne illimitée</string>
+    <string name="paywall_perk_2">Exports Pro : PDF paginé, Word (.docx), Markdown et SRT</string>
+    <string name="paywall_perk_3">Importez des vocaux WhatsApp, MP3, M4A, WAV et OGG</string>
+    <string name="paywall_perk_4">Recherche globale instantanée dans toutes vos transcriptions</string>
+    <string name="paywall_perk_5">Résumé IA optionnel avec votre clé (BYOK) · Zéro pub ni traceur</string>
+    <string name="plan_annual_title">Abonnement Annuel</string>
+    <string name="plan_annual_trial_sub">7 jours gratuits · Meilleur tarif</string>
+    <string name="plan_annual_sub">Facturation annuelle · Annulable à tout moment</string>
+    <string name="plan_annual_badge">-52 %</string>
+    <string name="plan_lifetime_title">Licence à Vie (Lifetime)</string>
+    <string name="plan_lifetime_sub">Paiement unique · Sans abonnement, à vous pour toujours</string>
+    <string name="plan_lifetime_badge">PAIEMENT UNIQUE</string>
+    <string name="plan_monthly_title">Abonnement Mensuel</string>
+    <string name="plan_monthly_sub">Sans engagement · Annulable sur Google Play</string>
+    <string name="cta_start_trial">Essayer 7 jours gratuits</string>
+    <string name="cta_unlock_lifetime">Débloquer à vie</string>
+    <string name="cta_activate_pro">Activer SafeScribe Pro</string>
+    <string name="privacy_footer">Vos audios ne quittent jamais votre téléphone</string>
+    <string name="action_restore_purchase">Restaurer l\'achat</string>
+
+    <string name="export_title">Exporter et partager</string>
+    <string name="export_subtitle">Généré localement sur votre appareil sans aucun envoi cloud.</string>
+</resources>

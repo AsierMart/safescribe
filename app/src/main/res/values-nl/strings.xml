@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SafeScribe</string>
+    <string name="app_subtitle">Crashbestendige Recorder + 100% Offline AI</string>
+    <string name="notif_channel_name">Veilige opname</string>
+    <string name="notif_channel_desc">Houdt offline opnames veilig actief met vergrendeld scherm</string>
+    <string name="notif_recording_active_title">SafeScribe · Offline opnemen</string>
+    <string name="notif_recording_paused_title">SafeScribe · Opname gepauzeerd</string>
+    <string name="notif_recording_subtitle">Continue flash-beveiliging (ADTS + fsync) actief</string>
+    <string name="action_pause">Pauzeren</string>
+    <string name="action_resume">Hervatten</string>
+    <string name="action_stop">Stoppen</string>
+    <string name="error_mic_permission_required">Microfoonmachtiging is vereist om op te nemen.</string>
+    <string name="error_playback_prepare">Kan audio niet voorbereiden om af te spelen.</string>
+    <string name="error_playback_failed">Afspeelfout: %1$s</string>
+    <string name="share_chooser_title">Delen vanuit SafeScribe</string>
+
+    <string name="tab_record">Opnemen</string>
+    <string name="tab_library">Bibliotheek</string>
+    <string name="tab_settings">Instellingen</string>
+    <string name="badge_pro">PRO</string>
+    <string name="badge_try_pro">Probeer Pro</string>
+    <string name="cat_meeting">Vergadering</string>
+    <string name="cat_class">College</string>
+    <string name="cat_consultation">Consult</string>
+    <string name="cat_interview">Interview</string>
+    <string name="cat_note">Notitie</string>
+
+    <string name="onboarding_step1_title">Crashbestendige audio-opname</string>
+    <string name="onboarding_step1_body">Elke seconde wordt direct naar flashgeheugen geschreven (ADTS + fsync). Zelfs bij een lege batterij wordt je opname automatisch hersteld.</string>
+    <string name="onboarding_step2_title">100% Offline Whisper AI</string>
+    <string name="onboarding_step2_body">Ingebouwde Whisper Base INT8 transcribeert in 99 talen lokaal op je telefoon. Geen cloud-uploads, geen advertenties, AVG/GDPR-proof.</string>
+    <string name="onboarding_step3_title">Zoeken, samenvatten &amp; exporteren</string>
+    <string name="onboarding_step3_body">Tik op tijdstempels om direct naar dat moment te springen, importeer WhatsApp-spraakberichten en exporteer naar PDF, Word (.docx), Markdown of SRT. 30 min/mnd gratis.</string>
+    <string name="onboarding_skip">Overslaan</string>
+    <string name="onboarding_next">Volgende</string>
+    <string name="onboarding_start">Aan de slag</string>
+
+    <string name="pill_offline_ai">Whisper Base AI · 100% Offline op apparaat</string>
+    <string name="hint_optional_title">Optionele titel (bijv. Overleg, College 4…)</string>
+    <string name="status_ready">KLAAR OM OP TE NEMEN</string>
+    <string name="status_recording">OPNAME · CRASHBEVEILIGING ACTIEF</string>
+    <string name="status_paused">GEPAUZEERD · OPGESLAGEN IN FLASH</string>
+    <string name="hint_tap_to_record">Tik om op te nemen (werkt met scherm uit)</string>
+    <string name="action_bookmark">Bladwijzer</string>
+    <string name="import_audio_title">Externe audio importeren</string>
+    <string name="import_audio_subtitle">WhatsApp-spraakberichten, MP3, M4A, WAV of OGG — 100% offline getranscribeerd</string>
+
+    <string name="paywall_title">SafeScribe Pro</string>
+    <string name="paywall_subtitle">Absolute privacy voor artsen, juristen, studenten &amp; teams</string>
+    <string name="paywall_perk_1">Onbeperkte 100% offline Whisper Base-transcriptie</string>
+    <string name="paywall_perk_2">Pro-export: PDF, Word (.docx), Markdown &amp; SRT-ondertitels</string>
+    <string name="paywall_perk_3">Importeer WhatsApp-audio, MP3, M4A, WAV &amp; OGG</string>
+    <string name="paywall_perk_4">Direct wereldwijd zoeken in alle transcripties &amp; bladwijzers</string>
+    <string name="paywall_perk_5">Optionele BYOK AI-samenvatting · Geen advertenties of trackers</string>
+    <string name="plan_annual_title">Jaarabonnement</string>
+    <string name="plan_annual_trial_sub">7 dagen gratis · Beste keuze</string>
+    <string name="plan_annual_sub">Jaarlijks gefactureerd · Altijd opzegbaar</string>
+    <string name="plan_annual_badge">BESPAAR 52%</string>
+    <string name="plan_lifetime_title">Lifetime Licentie</string>
+    <string name="plan_lifetime_sub">Eenmalige betaling · Geen abonnement, voor altijd van jou</string>
+    <string name="plan_lifetime_badge">EENMALIG</string>
+    <string name="plan_monthly_title">Maandabonnement</string>
+    <string name="plan_monthly_sub">Flexibel maandelijks · Altijd opzegbaar in Google Play</string>
+    <string name="cta_start_trial">Start 7 dagen gratis</string>
+    <string name="cta_unlock_lifetime">Lifetime Pro ontgrendelen</string>
+    <string name="cta_activate_pro">SafeScribe Pro activeren</string>
+    <string name="privacy_footer">Je audio verlaat nooit je telefoon</string>
+    <string name="action_restore_purchase">Aankoop herstellen</string>
+
+    <string name="export_title">Exporteren &amp; Delen</string>
+    <string name="export_subtitle">Lokaal gegenereerd op je apparaat zonder cloud-uploads.</string>
+</resources>

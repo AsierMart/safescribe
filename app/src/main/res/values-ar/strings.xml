@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SafeScribe</string>
+    <string name="app_subtitle">مسجل صوت آمن + ذكاء اصطناعي 100% بدون إنترنت</string>
+    <string name="notif_channel_name">التسجيل الآمن</string>
+    <string name="notif_channel_desc">يحافظ على استمرار التسجيل الآمن حتى مع إغلاق الشاشة</string>
+    <string name="notif_recording_active_title">SafeScribe · جاري التسجيل بدون إنترنت</string>
+    <string name="notif_recording_paused_title">SafeScribe · التسجيل متوقف مؤقتاً</string>
+    <string name="notif_recording_subtitle">الحفظ المستمر المقاوم للانقطاع (ADTS + fsync) نشط</string>
+    <string name="action_pause">إيقاف مؤقت</string>
+    <string name="action_resume">استئناف</string>
+    <string name="action_stop">إيقاف</string>
+    <string name="error_mic_permission_required">مطلوب إذن الميكروفون لتسجيل الصوت.</string>
+    <string name="error_playback_prepare">تعذر تحضير الصوت للتشغيل.</string>
+    <string name="error_playback_failed">خطأ في التشغيل: %1$s</string>
+    <string name="share_chooser_title">مشاركة من SafeScribe</string>
+
+    <string name="tab_record">تسجيل</string>
+    <string name="tab_library">المكتبة</string>
+    <string name="tab_settings">الإعدادات</string>
+    <string name="badge_pro">PRO</string>
+    <string name="badge_try_pro">جرّب Pro</string>
+    <string name="cat_meeting">اجتماع</string>
+    <string name="cat_class">محاضرة</string>
+    <string name="cat_consultation">استشارة</string>
+    <string name="cat_interview">مقابلة</string>
+    <string name="cat_note">ملاحظة</string>
+
+    <string name="onboarding_step1_title">تسجيل صوتي مقاوم للانقطاع</string>
+    <string name="onboarding_step1_body">يتم حفظ كل ثانية مباشرة على الذاكرة (ADTS + fsync). حتى لو نفدت البطارية، يتم استرداد تسجيلك تلقائياً.</string>
+    <string name="onboarding_step2_title">Whisper AI 100% بدون إنترنت</string>
+    <string name="onboarding_step2_body">نموذج Whisper Base INT8 المدمج يحول الصوت إلى نص بـ 99 لغة على هاتفك مباشرة. بدون رفع سحابي وبدون إعلانات.</string>
+    <string name="onboarding_step3_title">ابحث ولخص وصدّر بسهولة</string>
+    <string name="onboarding_step3_body">اضغط على أي طابع زمني للانتقال مباشرة، استورد رسائل واتساب الصوتية، وصدّر إلى PDF وWord وMarkdown وSRT. 30 دقيقة مجانية شهرياً.</string>
+    <string name="onboarding_skip">تخطي</string>
+    <string name="onboarding_next">التالي</string>
+    <string name="onboarding_start">ابدأ الآن</string>
+
+    <string name="pill_offline_ai">Whisper Base AI · 100% محلي على جهازك</string>
+    <string name="hint_optional_title">عنوان اختياري (مثل: اجتماع فريق، محاضرة 4…)</string>
+    <string name="status_ready">جاهز للتسجيل</string>
+    <string name="status_recording">جاري التسجيل · الحماية نشطة</string>
+    <string name="status_paused">متوقف مؤقتاً · محفوظ محلياً</string>
+    <string name="hint_tap_to_record">اضغط للتسجيل (يعمل والشاشة مغلقة)</string>
+    <string name="action_bookmark">علامة</string>
+    <string name="import_audio_title">استيراد ملف صوتي خارجي</string>
+    <string name="import_audio_subtitle">رسائل واتساب الصوتية، MP3، M4A، WAV أو OGG — تفريغ نصي 100% محلي</string>
+
+    <string name="paywall_title">SafeScribe Pro</string>
+    <string name="paywall_subtitle">خصوصية مطلقة للأطباء والمحامين والطلاب والشركات</string>
+    <string name="paywall_perk_1">تفريغ نصي غير محدود بـ Whisper Base بدون إنترنت</string>
+    <string name="paywall_perk_2">تصدير احترافي: PDF، Word (.docx)، Markdown وSRT</string>
+    <string name="paywall_perk_3">استيراد الصوت الخارجي: واتساب، MP3، M4A، WAV وOGG</string>
+    <string name="paywall_perk_4">بحث فوري شامل في جميع التسجيلات والعلامات</string>
+    <string name="paywall_perk_5">ملخص ذكاء اصطناعي اختياري بمفتاحك (BYOK) · بدون إعلانات</string>
+    <string name="plan_annual_title">الخطة السنوية</string>
+    <string name="plan_annual_trial_sub">تجربة مجانية 7 أيام · أفضل قيمة</string>
+    <string name="plan_annual_sub">دفع سنوي · إلغاء في أي وقت</string>
+    <string name="plan_annual_badge">وفر 52%</string>
+    <string name="plan_lifetime_title">رخصة مدى الحياة (Lifetime)</string>
+    <string name="plan_lifetime_sub">دفعة واحدة فقط · بدون اشتراك للأبد</string>
+    <string name="plan_lifetime_badge">دفعة واحدة</string>
+    <string name="plan_monthly_title">الخطة الشهرية</string>
+    <string name="plan_monthly_sub">دفع شهري مرن · إلغاء في أي وقت من Google Play</string>
+    <string name="cta_start_trial">ابدأ 7 أيام مجاناً</string>
+    <string name="cta_unlock_lifetime">شراء رخصة مدى الحياة</string>
+    <string name="cta_activate_pro">تفعيل SafeScribe Pro</string>
+    <string name="privacy_footer">تسجيلاتك لا تغادر هاتفك أبداً</string>
+    <string name="action_restore_purchase">استعادة المشتريات</string>
+
+    <string name="export_title">تصدير ومشاركة</string>
+    <string name="export_subtitle">يتم إنشاؤه محلياً على جهازك دون رفع سحابي.</string>
+</resources>

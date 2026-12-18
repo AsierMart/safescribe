@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SafeScribe</string>
+    <string name="app_subtitle">Kesintiye Dayanıklı Kayıt + %100 Çevrimdışı YZ</string>
+    <string name="notif_channel_name">Güvenli Kayıt</string>
+    <string name="notif_channel_desc">Ekran kapalıyken bile çevrimdışı kaydı güvenle sürdürür</string>
+    <string name="notif_recording_active_title">SafeScribe · Çevrimdışı kaydediliyor</string>
+    <string name="notif_recording_paused_title">SafeScribe · Kayıt duraklatıldı</string>
+    <string name="notif_recording_subtitle">Sürekli flash koruması (ADTS + fsync) etkin</string>
+    <string name="action_pause">Duraklat</string>
+    <string name="action_resume">Devam Et</string>
+    <string name="action_stop">Durdur</string>
+    <string name="error_mic_permission_required">Ses kaydetmek için mikrofon izni gerekiyor.</string>
+    <string name="error_playback_prepare">Ses oynatma için hazırlanamadı.</string>
+    <string name="error_playback_failed">Oynatma hatası: %1$s</string>
+    <string name="share_chooser_title">SafeScribe üzerinden paylaş</string>
+
+    <string name="tab_record">Kaydet</string>
+    <string name="tab_library">Kitaplık</string>
+    <string name="tab_settings">Ayarlar</string>
+    <string name="badge_pro">PRO</string>
+    <string name="badge_try_pro">Pro\'yu Dene</string>
+    <string name="cat_meeting">Toplantı</string>
+    <string name="cat_class">Ders</string>
+    <string name="cat_consultation">Danışmanlık</string>
+    <string name="cat_interview">Röportaj</string>
+    <string name="cat_note">Not</string>
+
+    <string name="onboarding_step1_title">Kesintiye Dayanıklı Ses Kaydı</string>
+    <string name="onboarding_step1_body">Her saniye doğrudan flash belleğe yazılır (ADTS + fsync). Pil bitse bile kaydınız otomatik kurtarılır.</string>
+    <string name="onboarding_step2_title">%100 Çevrimdışı Whisper YZ</string>
+    <string name="onboarding_step2_body">Yerleşik Whisper Base INT8, 99 dilde doğrudan telefonunuzda yazıya döker. Bulut yüklemesi yok, reklam yok.</string>
+    <string name="onboarding_step3_title">Ara, Özetle ve Dışa Aktar</string>
+    <string name="onboarding_step3_body">Zaman damgasına dokunup o saniyeye atlayın, WhatsApp seslerini içe aktarın ve PDF, Word (.docx), Markdown veya SRT olarak dışa aktarın.</string>
+    <string name="onboarding_skip">Atla</string>
+    <string name="onboarding_next">İleri</string>
+    <string name="onboarding_start">Başla</string>
+
+    <string name="pill_offline_ai">Whisper Base YZ · Cihazda %100 Çevrimdışı</string>
+    <string name="hint_optional_title">İsteğe bağlı başlık (örn. Toplantı, Ders 4…)</string>
+    <string name="status_ready">KAYDA HAZIR</string>
+    <string name="status_recording">KAYDEDİLİYOR · KORUMA ETKİN</string>
+    <string name="status_paused">DURAKLATILDI · KAYDEDİLDİ</string>
+    <string name="hint_tap_to_record">Kaydetmek için dokunun (ekran kapalıyken çalışır)</string>
+    <string name="action_bookmark">İşaret</string>
+    <string name="import_audio_title">Harici ses içe aktar</string>
+    <string name="import_audio_subtitle">WhatsApp sesli mesajları, MP3, M4A, WAV veya OGG — %100 çevrimdışı</string>
+
+    <string name="paywall_title">SafeScribe Pro</string>
+    <string name="paywall_subtitle">Doktorlar, avukatlar, öğrenciler ve ekipler için tam gizlilik</string>
+    <string name="paywall_perk_1">Sınırsız %100 çevrimdışı Whisper Base yazıya dökme</string>
+    <string name="paywall_perk_2">Pro dışa aktarma: PDF, Word (.docx), Markdown ve SRT</string>
+    <string name="paywall_perk_3">WhatsApp sesleri, MP3, M4A, WAV ve OGG içe aktarma</string>
+    <string name="paywall_perk_4">Tüm kayıtlar ve işaretler arasında anında genel arama</string>
+    <string name="paywall_perk_5">İsteğe bağlı BYOK YZ özeti · Sıfır reklam ve izleyici</string>
+    <string name="plan_annual_title">Yıllık Plan</string>
+    <string name="plan_annual_trial_sub">7 gün ücretsiz · En avantajlı</string>
+    <string name="plan_annual_sub">Yıllık faturalandırma · İstediğiniz zaman iptal</string>
+    <string name="plan_annual_badge">%52 TASARRUF</string>
+    <string name="plan_lifetime_title">Ömür Boyu Lisans (Lifetime)</string>
+    <string name="plan_lifetime_sub">Tek seferlik ödeme · Aboneliksiz, sonsuza dek sizin</string>
+    <string name="plan_lifetime_badge">TEK SEFERLİK</string>
+    <string name="plan_monthly_title">Aylık Plan</string>
+    <string name="plan_monthly_sub">Esnek aylık · Google Play\'den dilediğiniz zaman iptal</string>
+    <string name="cta_start_trial">7 gün ücretsiz başla</string>
+    <string name="cta_unlock_lifetime">Ömür Boyu Pro\'yu Aç</string>
+    <string name="cta_activate_pro">SafeScribe Pro\'yu Etkinleştir</string>
+    <string name="privacy_footer">Ses kayıtlarınız telefonunuzdan asla çıkmaz</string>
+    <string name="action_restore_purchase">Satın alımı geri yükle</string>
+
+    <string name="export_title">Dışa Aktar ve Paylaş</string>
+    <string name="export_subtitle">Bulut yüklemesi olmadan cihazınızda yerel olarak oluşturulur.</string>
+</resources>
